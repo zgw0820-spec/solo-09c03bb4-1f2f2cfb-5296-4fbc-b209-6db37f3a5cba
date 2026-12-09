@@ -5,7 +5,7 @@ ENV PYTHONUNBUFFERED=1 \
     PORT=8080
 
 WORKDIR /app
-COPY app/walcompact.py app/server.py ./
+COPY app/walcompact.py app/walcontinue.py app/server.py ./
 
 RUN useradd --system --uid 10001 walcompact \
     && mkdir -p /data \
